@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lab name="first" version="1" scripttimeout="300" password="" author="1" countdown="60" darkmode="" mode3d="" nogrid="" joinable="2" joinable_emails="1" openable="2" openable_emails="1" editable="2" editable_emails="1" multi_config_active="">
+  <topology>
+    <nodes>
+      <node id="1" type="vpcs" template="vpcs" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="354" name="VPC" top="327" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+      <node id="3" type="dynamips" template="c3640" config="0" config_script="embedded" script_timeout="" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="c3640-jk9s-mz.124-16.image" left="330" name="C3640" top="150" size="0" console="" ethernet="0" nvram="128" ram="128" serial="0" idlepc="0x604b1edc" cpu="0" cpulimit="1" dynamips_options="-P 3600 -X" slot1="NM-4E" slot2="" slot3="">
+        <interface id="16" name="e1/0" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize=""/>
+      </node>
+    </nodes>
+    <networks>
+      <network id="1" type="bridge" name="C3640iface_16" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+    </networks>
+  </topology>
+</lab>
